@@ -1,0 +1,6 @@
+# privacy: never upload textbook files or PDFs to Vercel
+textbook/
+textbooks/
+*.pdf
+node_modules/
+.next/

@@ -1,0 +1,120 @@
+import type { ChapterMeta } from "@/types/study";
+
+/**
+ * Midterm syllabus mapped to Scully & Zubairy, "Quantum Optics" (Cambridge, 1997).
+ */
+export const MIDTERM_CHAPTERS: ChapterMeta[] = [
+  {
+    number: 1,
+    slug: "ch01",
+    title: "Quantum Theory of Radiation",
+    pages: "pp. 1–45",
+    syllabusUnit: "Unit 1 · Field Quantization & Vacuum",
+    topics: [
+      "EM field quantization",
+      "Fock (number) states",
+      "Zero-point energy & vacuum fluctuations",
+      "Lamb shift (Welton derivation)",
+      "Casimir force (G&K 2.6 / Meystre 7.5)",
+    ],
+    ready: true,
+  },
+  {
+    number: 2,
+    slug: "ch02",
+    title: "Coherent and Squeezed States",
+    pages: "pp. 46–71",
+    syllabusUnit: "Unit 2 · Quantum States of Light",
+    topics: [
+      "Coherent states |α⟩ & displacement operator",
+      "Poissonian photon statistics",
+      "Quadrature squeezing & uncertainty ellipses",
+      "Squeeze operator S(ξ)",
+    ],
+    ready: true,
+  },
+  {
+    number: 3,
+    slug: "ch03",
+    title: "Quantum Distribution Theory",
+    pages: "pp. 72–96",
+    syllabusUnit: "Unit 2 · Quasi-Probability Distributions",
+    topics: [
+      "Glauber-Sudarshan P-representation",
+      "Thermal state density operator",
+      "Husimi Q-representation",
+      "Wigner-Weyl distribution W(α, α*)",
+    ],
+    ready: true,
+  },
+  {
+    number: 4,
+    slug: "ch04",
+    title: "Field-Field & Photon-Photon Interferometry",
+    pages: "pp. 97–144",
+    syllabusUnit: "Unit 3 · Coherence Properties of Light",
+    topics: [
+      "First-order coherence g^(1)(τ)",
+      "Second-order coherence g^(2)(τ) & HBT effect",
+      "Beam splitters, Mach-Zehnder & Hong-Ou-Mandel",
+      "Antibunching & homodyne detection",
+    ],
+    ready: true,
+  },
+  {
+    number: 5,
+    slug: "ch05",
+    title: "Atom-Field Interaction (Semiclassical)",
+    pages: "pp. 145–192",
+    syllabusUnit: "Unit 4 · Light-Matter Interaction",
+    topics: [
+      "Dipole (r·E) & minimal-coupling Hamiltonians",
+      "Two-level atom & Rabi oscillations",
+      "Rotating-wave approximation (RWA)",
+      "Optical Bloch equations & density matrix",
+    ],
+    ready: true,
+  },
+  {
+    number: 6,
+    slug: "ch06",
+    title: "Atom-Field Interaction (Quantum)",
+    pages: "pp. 193–219",
+    syllabusUnit: "Unit 4 · Jaynes-Cummings & Spontaneous Emission",
+    topics: [
+      "Jaynes-Cummings Hamiltonian",
+      "Collapse and revival of Rabi oscillations",
+      "Weisskopf-Wigner spontaneous emission",
+      "Single-mode cavity QED",
+    ],
+    ready: true,
+  },
+  {
+    number: 8,
+    slug: "ch08",
+    title: "Quantum Theory of Damping (Master Equation)",
+    pages: "pp. 248–270",
+    syllabusUnit: "Unit 5 · Open Quantum Systems",
+    topics: [
+      "System-reservoir Born-Markov master equation",
+      "Atomic decay in thermal & squeezed reservoirs",
+      "Cavity field damping",
+      "Quantum jump / wave-function Monte Carlo",
+    ],
+    ready: true,
+  },
+  {
+    number: 10,
+    slug: "ch10",
+    title: "Resonance Fluorescence & Dressed States",
+    pages: "pp. 291–326",
+    syllabusUnit: "Unit 4 · Resonance Fluorescence",
+    topics: [
+      "Weak vs. strong driving field limits",
+      "Mollow triplet spectrum",
+      "Dressed-state basis description",
+      "Photon antibunching in fluorescence",
+    ],
+    ready: true,
+  },
+];
